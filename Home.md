@@ -10,6 +10,8 @@ This is a Node server template. It's meant to be destroyed and rebuilt. I did it
 
 The folder structure is rather complex, so I advise you read through the *very detailed* [files explanation section](https://github.com/angelod1as/node_starter/wiki/Files-explanation).
 
+If you want to know why I use this or that package, read [the Package.json walkthrough](https://github.com/angelod1as/node_starter/wiki/Package.json-walkthrough)
+
 ## Implementations
 
 In this template, there are a few pre-made implementations.
