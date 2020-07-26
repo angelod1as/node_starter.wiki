@@ -10,6 +10,7 @@
     |-- .gitignore
     |-- README.md
     |-- babel.config.js
+    |-- Insomnia.json
     |-- jest.config.js
     |-- ormconfig.example.json
     |-- ormconfig.json
