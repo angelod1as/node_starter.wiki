@@ -150,4 +150,4 @@
             |-- .gitkeep
 ```
 
-See ____ for *each* folder explanation.
+[See here for *each* file and folder detailed explanation](https://github.com/angelod1as/node_starter/wiki/Files-explanation)
