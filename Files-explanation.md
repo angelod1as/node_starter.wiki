@@ -15,6 +15,7 @@
 - ormconfig.json: Server Usage configuration file. Follow `ormconfig.example.json`.
 - prettier.config.js: Prettier configuration file
 - tsconfig.json: Typescript configuration file
+- Insomnia.json: Import this file with [Insomnia Core](https://insomnia.rest/download/) and test the endpoints!
 - package.json: see below
 
 ## Folders and files walkthrough
