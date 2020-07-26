@@ -4,6 +4,21 @@
 
 [See the simplified file structure here](https://github.com/angelod1as/node_starter/wiki/Folder-structure).
 
+## Root files walkthrough
+
+- .gitignore: Ignores files and folders from git
+- .env: It's imperative to have a `.env` file following `.env.example`. Fill the missing information before running server.
+- .eslintignore: Ignores files and folders from eslint
+- .eslintrc.json: Eslint configuration file
+- babel.config.js: Babel configuration file
+- jest.config.js: Jest configuration file
+- ormconfig.json: Server Usage configuration file. Follow `ormconfig.example.json`.
+- prettier.config.js: Prettier configuration file
+- tsconfig.json: Typescript configuration file
+- package.json: see below
+
+## Folders and files walkthrough
+
 The list is ordered by folder complexity: from least complex to "absolute mess".
 
 - **📁 tmp/**
